@@ -136,7 +136,7 @@ export async function sendApplicationEmail({
     </html>
   `;
 
-  const recipient = process.env.NOTIFICATION_EMAIL || 'lowensweb@gmail.com';
+  const recipient = process.env.NOTIFICATION_EMAIL || 'langstonowens2009@gmail.com';
 
   try {
     const { data, error } = await resend.emails.send({

@@ -40,6 +40,6 @@ app.listen(PORT, () => {
   if (!process.env.RESEND_API_KEY || process.env.RESEND_API_KEY.includes('your_resend_api_key')) {
     console.warn(`⚠️ Warning: RESEND_API_KEY is not set yet in .env! Get one at https://resend.com/api-keys`);
   } else {
-    console.log(`✅ Resend API Key is configured and ready to send to lowensweb@gmail.com.`);
+    console.log(`✅ Resend API Key is configured and ready to send to langstonowens2009@gmail.com.`);
   }
 });
