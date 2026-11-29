@@ -15,7 +15,7 @@ This repository contains the complete production-ready source code for **ELEV8vx
    - Smooth 3D card flip transitions with keyboard accessibility and mobile-optimized responsive layout.
 
 2. **Project Intake Architecture & Form Submission:**
-   - Multi-step intake flow routing directly via Resend to `lowensweb@gmail.com`.
+   - Multi-step intake flow routing directly via Resend to `sales@elev8vx.com`.
    - Client and business requirements capture with automated prompt generation for rapid prototyping.
 
 3. **Multi-Channel Contact Suite:**

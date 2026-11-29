@@ -1,6 +1,6 @@
 /**
  * LowensELEVATE - Client-Side Interactive Logic
- * Handles Form Submission to lowensweb@gmail.com, Sticky Nav, Mobile Menu, and Modals
+ * Handles Form Submission to sales@elev8vx.com, Sticky Nav, Mobile Menu, and Modals
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -127,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
             modalSummary.innerHTML = `
               <div class="space-y-2 text-sm text-slate-700 bg-slate-50 p-4 rounded-lg border border-slate-200">
                 <div class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 mb-1">
-                  <span>✓ Delivered via Resend to lowensweb@gmail.com</span>
+                  <span>✓ Delivered to sales@elev8vx.com</span>
                 </div>
                 <p><strong>Business:</strong> ${escapeHtml(businessName)}</p>
                 <p><strong>Contact:</strong> ${escapeHtml(contactName)} (${escapeHtml(email)} / ${escapeHtml(phone || 'N/A')})</p>
@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <p><strong>Business:</strong> ${escapeHtml(businessName)}</p>
                 <p><strong>Contact:</strong> ${escapeHtml(contactName)} (${escapeHtml(email)})</p>
                 <p class="text-xs text-slate-500 pt-2 border-t border-amber-200">
-                  Langston Owens can also be emailed directly at <strong>lowensweb@gmail.com</strong>.
+                  Langston Owens can also be emailed directly at <strong>sales@elev8vx.com</strong>.
                 </p>
               </div>
             `;
@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <p><strong>Contact:</strong> ${escapeHtml(contactName)} (${escapeHtml(email)})</p>
               <p><strong>Status:</strong> ${escapeHtml(websiteStatus)}</p>
               <p class="text-xs text-slate-500 pt-2 border-t border-emerald-200">
-                A copy has been prepped for <strong>lowensweb@gmail.com</strong>. Langston Owens will review and email you within 48 hours.
+                A copy has been prepped for <strong>sales@elev8vx.com</strong>. Langston Owens will review and email you within 48 hours.
               </p>
             </div>
           `;
@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyEmailBtns = document.querySelectorAll('.copy-email-btn');
   copyEmailBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      const email = 'lowensweb@gmail.com';
+      const email = 'sales@elev8vx.com';
       navigator.clipboard.writeText(email).then(() => {
         const originalText = btn.getAttribute('data-original') || btn.innerHTML;
         btn.setAttribute('data-original', originalText);
