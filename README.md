@@ -10,8 +10,8 @@
 This repository contains the complete production-ready source code for **ELEV8vx**, designed to help businesses build credibility, scale their online presence, and convert visitors into paying clients with clean, high-performance web engineering.
 
 ### Included Features & Architecture:
-1. **Interactive Team 3D Flip Cards:**
-   - Featuring **Langston Owens** (Founder & Principal Developer — *Engineering & Design*) and **Dimitry Gioldasis** (Sales & Client Management).
+1. **Interactive Founder 3D Flip Card:**
+   - Featuring **Langston Owens** (Founder & Principal Developer — *Engineering & Design*).
    - Smooth 3D card flip transitions with keyboard accessibility and mobile-optimized responsive layout.
 
 2. **Project Intake Architecture & Form Submission:**
